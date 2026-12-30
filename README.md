@@ -1,25 +1,7 @@
-### Hi there 👋, Ergyun Hasan
-#### "Unlocking Business Insights with Python, SQL, and Data Visualization"
-!["Unlocking Business Insights with Python, SQL, and Data Visualization - Data Analyst & Pythonista"](https://github.com/ERG-SEZ/ERG-SEZ/blob/main/data_banner.jpg)
+<img src="header.png" alt="LLM apps, RAG and AI agents" width="100%">
 
-I have a passion for turning complex data into actionable insights. I am skilled in analyzing datasets using various tools and techniques to identify trends, patterns, and anomalies such as data cleaning and manipulation, data visualization, and reporting. 
+- **Start with a real problem.** The use case comes first, then the model.
+- **Show the source.** An answer should be traceable to the text it came from.
+- **"I don't know" is a valid answer.** I prefer that to a confident guess.
 
-I am a self-starter and a quick learner, always eager to expand my skill set and knowledge. I have excellent communication skills and the ability to present complex data in a clear.
-
-
-
-<h3 align="left">Skills:</h3>
-<p align="left">
-• SQL (MySQL, PostgreSQL) <br>
-• Python (Pandas, NumPy, Matplotlib, Seaborn) <br>
-• Tableau <br>
-• Excel (VLOOKUP, Conditional Formatting, Pivot Tables, Pivot Charts, Functions)<br>
-• Microsoft Power BI
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/erg%C3%BCn-sezgin-bb3729a4/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ergün sezgin" height="30" width="40" /></a>
-</p>
- 
-
+I write about what I build on [LinkedIn](https://www.linkedin.com/in/erg%C3%BCn-sezgin-bb3729a4/).
